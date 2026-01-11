@@ -1,3 +1,4 @@
+import "../i18n.config";
 import '../styles/globals.css';
 import { Inter } from 'next/font/google';
 import { Metadata, Viewport } from 'next';
